@@ -136,3 +136,6 @@ h1,h2,h3{font-family:var(--f-h);font-weight:700;letter-spacing:0;margin:0}
 .hero__fig--facts figcaption{font-size:.74rem;color:var(--muted);padding:.6rem .2rem .1rem;border-top:1px solid rgba(46,42,38,.08);margin-top:.2rem}
 .cl__note{font-size:.8rem;color:var(--muted);margin:.65rem 0 0}
 @media (max-width:900px){.hero__fig--facts{max-width:280px}}
+
+.iband{margin:0 0 clamp(56px,7vw,96px);line-height:0}
+.iband img{width:100%;height:clamp(210px,44vw,400px);object-fit:cover;object-position:50% 50%;display:block}
