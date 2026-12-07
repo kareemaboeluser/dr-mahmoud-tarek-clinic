@@ -139,3 +139,5 @@ h1,h2,h3{font-family:var(--f-h);font-weight:700;letter-spacing:0;margin:0}
 
 .iband{margin:0 0 clamp(56px,7vw,96px);line-height:0}
 .iband img{width:100%;height:clamp(210px,44vw,400px);object-fit:cover;object-position:50% 50%;display:block}
+
+@media (max-width:600px){.walk__rail{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;overflow:visible;padding-bottom:0}.walk__rail .step{flex:none}}
